@@ -1,24 +1,9 @@
-/*
-    Destrinchando "customElements.define("icon-star", class extends HTMLElement"
-        customElements
-            Basicamente o que o nome diz, estamos criando um elemento novo customizado
-
-        define(name, constructor)
-            - Name: Estamos definindo o nome do novo elemento
-            - Construtor (class extends HTMLElement):
-                - class: Define que o novo elemento vai ser criado como uma classe
-                - extends HTMLElement: Diz que, para esse elemento específico que estamos criando, ele tem a sua própria estrutura HTML, independente da página que será inserido futuramente.
-
-        connectedCallback()
-            Método de implementação do novo elemento dentro da página que será inserida, ou seja, ele faz o **icon-star** rodar
-*/
-
 class StarRatingComponent extends HTMLElement {
     constructor() {             // se colocar constructos(), o super() DEVE SEMPRE SER A PRIMEIRA LINHA... sei lá pq
         super();
         this.root = this.attachShadow({mode: "open"});
     }
-    connectedCallback() {
+    connectedCallback() {               // Método de implementação do novo elemento dentro da página que será inserida, ou seja, ele faz o **icon-star** rodar
         this.innerHTML = `
             <template id="star-rating-template">
                 <ul class="rating">
@@ -76,9 +61,17 @@ class StarRatingComponent extends HTMLElement {
     }
 };
 
+
 customElements.define("star-rating", StarRatingComponent);
 
-// Custom Element
+/*
+customElements: Basicamente o que o nome diz, estamos criando um elemento novo customizado 
+define(name, constructor)
+    - Name = "iscon-star": Estamos definindo o nome do novo elemento
+    - Construtor (class extends HTMLElement):
+        - class: Define que o novo elemento vai ser criado como uma classe
+        - extends HTMLElement: Diz que, para esse elemento específico que estamos criando, ele tem a sua própria estrutura HTML, independente da página que será inserido futuramente.
+*/
 customElements.define("icon-star", class extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `★`
