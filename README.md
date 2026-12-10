@@ -15,4 +15,4 @@ Your First Web Component | Tutorial from Max Firtman](https://www.youtube.com/wa
 
 | Atividades |
 |  --------- |
-| [Estudo do vídeo](./docs/study.md) [Your First Web Component](https://www.youtube.com/watch?v=aPi4b49lx80) |
+| [Estudo do vídeo Your First Web Component](./docs/study.md) |
